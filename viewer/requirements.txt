@@ -1,0 +1,4 @@
+pyserial>=3.5
+pygame>=2.1
+numpy>=1.22
+matplotlib>=3.5
