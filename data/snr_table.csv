@@ -1,0 +1,8 @@
+﻿label,node,mean_delta,std_touch,std_noise,snr_node,snr_median_noise,sign
+touch R1C1,R1C1,204.72,1.46,0.17,709.2,709.2,increase
+pt x24 y24,R3C3,205.07,3.24,0.49,420.4,710.4,increase
+pt x36 y12,R2C4,161.38,4.07,0.50,321.2,559.0,increase
+pt x60 y60,R6C6,196.91,3.06,0.22,682.1,682.1,increase
+pt x12 y48,R5C2,179.57,4.00,0.47,380.0,622.0,increase
+battery,R3C4,194.62,1.09,0.10,674.2,674.2,increase
+charger,R3C4,214.17,3.15,0.10,741.9,741.9,increase
